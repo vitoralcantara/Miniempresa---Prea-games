@@ -1,0 +1,36 @@
+1. Não permitir que o Dami continue realizando as operações de comer e dormir quando o nível fome e sono estiverem zerados.
+Personagem fica em "coma" e não pode ser usado por algumas horas ou dias.
+
+2. Ampliar os movimentos do Dami (menina). (Designers farão na reunião de quarta)
+
+3. Ainda falta alguma trilha sonora para o jogo.
+
+4. Fazer com que não precise clicar novamente no estabelecimento, quando o dami chegar na frente dele, para fazer o popup abrir.
+
+5. Fazer com que, a cada clique, ele volte a esconder o cursor, pois atuamente, se você clicar com o botão direito, para mostrar as opções do flash, o cursor-seta fica aparecendo para sempre.
+
+6. Opção de excluir o personagem (é a única forma de ele poder criar um novo)
+
+7. Permitir que o usuário edite o nome do dami (inicialmente sera o nome do usuario no facebook)
+
+8. Fazer com que o popup suma automaticamente após 5 segundos.
+
+9. Avisar quando tiver com nível crítico de fome/sono
+
+10. Colocar o banner da JA em uma das lojas, para mostrar como funciona.
+
+11. Colocar a good-intentions.mp3 para funcionar.
+
+12. Colocar como Flash Alvo (compilação) a versão 10 ao invés da 11.
+
+13. Inserir a função para o pegar os dados do facebook:
+
+import adobe.external.ExternalInterface;
+
+
+ExternalInterface.addCallback("setData",funcaoQqr);
+
+
+function funcaoQqr(id, nome): void {
+// bla bla bla
+}

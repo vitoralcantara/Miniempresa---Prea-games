@@ -1,0 +1,22 @@
+﻿==========
+ 1ª CENA
+==========
+
+Logotipo da empresa (e patrocinadores, se tiver).
+Verifica se há conexão com o servidor. Se houver, vai para a próxima cena, caso contrário, avança para um frame (nesta mesma cena) com um aviso de que não foi possível estabelecer conexão com o servidor, pedindo para o usuário tentar conectar posteriormente.
+
+==========
+ 2ª CENA
+==========
+
+Criação de um personagem, caso a conta facebook do jogador ainda não tenha um registrado.
+Atualmente ele pode criar um personagem "Davi" ou uma "Damina".
+
+==========
+ 3ª CENA
+==========
+
+Personagem anda, através do clique do mouse, por um cenário horizontalmente infinito, onde pode utilizar estabelecimentos para amenizar sua fome e sono (aumentam com o tempo).
+Na parte superior da tela do jogo, há o status de fome e sono do personagem (lado direito) e nome do seu personagem (lado esquerdo) [obs: ainda não há uma tela em que ele seleciona o nome do personagem]
+Ao passar o mouse na porta dos estabelecimentos, o ícone do mouse muda para a representação da ação (comer: sanduíche, dormir: cama).
+Há sons ambiente (pássaros e cachorros), sons para clique do mouse, ações e movimentação do personagem, entrada do logotipo.

@@ -1,0 +1,15 @@
+{
+    "nome":"teobaldo",
+	"sexo":"F",
+	"sono":"30",
+	"fome":"25",
+	"energia": "40",
+    "cabelo":"hair502",
+    "corpo":"body21",
+    "corCorpo":"color11",
+    "corCabelo":"color21",
+    "accId":"g3m5&2jd",
+    "inteligencia": "31",
+    "satisfacao": "70",
+    "sucesso": "true"
+}

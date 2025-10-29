@@ -1,0 +1,31 @@
+Exemplo de Exceção
+	{
+		"status": "fail"
+		"contentType": "Exception"
+		"content":
+			{
+				"error": "erro005"
+				"cause": "nois na fita"
+				"message": "Invalid name"
+			}
+	}
+Exemplo de Dami
+	{
+		"status": "success"
+		"contentType" : "Dami"
+		"content":
+			{
+				"nome":"teobaldo"
+				"cabelo":"hair502"
+				"corpo":"body21"
+				"corCorpo":"color11"
+				"corCabelo":"color21"
+				"accId":"g3m5&2jd"
+				"fome": 80
+				"energia": 40
+				"forca": 30
+				"inteligencia": 31
+				"satisfacao": 70
+				
+			}
+	}
